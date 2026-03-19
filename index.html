@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Accessible Interactive Photo Gallery</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js"></script>
+</head>
+<body onload="addTabFocus()">
+
+  <header>
+    <h1>Accessible Interactive Photo Gallery</h1>
+    <p>Hover over or focus on an image to display it in the preview area.</p>
+  </header>
+
+  <main>
+    <div id="image">
+      Hover over an image below to display here.
+    </div>
+
+    <div class="gallery">
+      <img src="images/photo1.jpg" alt="Man Holding Bags of Goldfish"
+        onmouseover="upDate(this)" onmouseleave="unDo()"
+        onfocus="upDate(this)" onblur="unDo()">
+
+      <img src="images/photo2.jpg" alt="Paintings Displayed on a Car"
+        onmouseover="upDate(this)" onmouseleave="unDo()"
+        onfocus="upDate(this)" onblur="unDo()">
+
+      <img src="images/photo3.jpg" alt="A Bull Amid Sparks"
+        onmouseover="upDate(this)" onmouseleave="unDo()"
+        onfocus="upDate(this)" onblur="unDo()">
+
+      <img src="images/photo4.jpg" alt="A Horse Surrounded by a Crowd"
+        onmouseover="upDate(this)" onmouseleave="unDo()"
+        onfocus="upDate(this)" onblur="unDo()">
+
+      <img src="images/photo5.jpg" alt="Interviewed with Dozens of Mics"
+        onmouseover="upDate(this)" onmouseleave="unDo()"
+        onfocus="upDate(this)" onblur="unDo()">
+
+      <img src="images/photo6.jpg" alt="Kids Touching a Pool of Water"
+        onmouseover="upDate(this)" onmouseleave="unDo()"
+        onfocus="upDate(this)" onblur="unDo()">
+    </div>
+  </main>
+
+</body>
+</html>
